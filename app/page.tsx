@@ -79,7 +79,7 @@ export default function Home() {
           <div className="beta-card">
             <span className="beta-dot" />
             <strong>Early access preview</strong>
-            <p>We're shaping a more transparent home for creators.</p>
+            <p>We&apos;re shaping a more transparent home for creators.</p>
             <button onClick={() => setNotice("Creator updates will be available when the beta program opens.")}>Learn about the vision <span>↗</span></button>
           </div>
           <div className="sidebar-foot">A concept in progress <span>·</span> v0.1</div>
